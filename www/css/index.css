@@ -1,0 +1,182 @@
+/* ===== Base — Naruto theme ===== */
+body, .ui-page, .ui-content {
+    background: #fdf6e8 !important;
+    font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: #1a1a1a;
+}
+
+/* ===== Header — bandeau ninja ===== */
+.ui-header {
+    background: linear-gradient(135deg, #f97316, #ea580c) !important;
+    border: none !important;
+    border-bottom: 4px solid #1a1a1a !important;
+    box-shadow: 0 3px 10px rgba(234, 88, 12, 0.4);
+}
+.ui-header .ui-title {
+    color: #fff !important;
+    text-shadow: 1px 1px 0 #1a1a1a !important;
+    font-weight: 700 !important;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+/* ===== Footer ===== */
+.ui-footer {
+    background: #1a1a1a !important;
+    border: none !important;
+    border-top: 3px solid #f97316 !important;
+}
+.ui-footer .ui-title {
+    color: #f97316 !important;
+    text-shadow: none !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    letter-spacing: 1px;
+}
+
+/* ===== Input ===== */
+#taskField {
+    border: 2px solid #1a1a1a !important;
+    border-radius: 8px !important;
+    padding: 14px 16px !important;
+    font-size: 16px !important;
+    background: #fff !important;
+    box-shadow: 0 2px 0 #1a1a1a;
+    transition: box-shadow 0.15s, transform 0.15s;
+}
+#taskField:focus {
+    border-color: #f97316 !important;
+    box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.25) !important;
+    outline: none !important;
+}
+.ui-input-text {
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+label[for="taskField"] {
+    font-weight: 700 !important;
+    color: #1a1a1a !important;
+    margin-bottom: 8px !important;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ===== Buttons ===== */
+#addButton, #resetButton {
+    border-radius: 8px !important;
+    font-weight: 700 !important;
+    padding: 12px !important;
+    font-size: 15px !important;
+    border: 2px solid #1a1a1a !important;
+    text-shadow: none !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 3px 0 #1a1a1a;
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+#addButton {
+    background: #f97316 !important;
+    color: #fff !important;
+}
+#resetButton {
+    background: #fff !important;
+    color: #1a1a1a !important;
+}
+#addButton:active, #resetButton:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 #1a1a1a;
+}
+
+/* ===== Section titles ===== */
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 24px 0 12px 4px;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #1a1a1a;
+}
+.section-title .badge {
+    background: #1a1a1a;
+    color: #f97316;
+    padding: 3px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    border: 2px solid #f97316;
+}
+.section-title.done .badge {
+    background: #f97316;
+    color: #1a1a1a;
+    border-color: #1a1a1a;
+}
+
+/* ===== Listview ===== */
+.ui-listview {
+    background: transparent !important;
+    margin: 0 !important;
+}
+.ui-listview > li {
+    background: #fff !important;
+    border: 2px solid #1a1a1a !important;
+    border-radius: 8px !important;
+    margin-bottom: 10px !important;
+    box-shadow: 3px 3px 0 #1a1a1a;
+    padding: 16px 18px !important;
+    font-size: 16px !important;
+    color: #1a1a1a !important;
+    border-left: 6px solid #f97316 !important;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+.ui-listview > li:active {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 #1a1a1a;
+}
+.ui-listview > li .ui-link,
+.ui-listview > li a {
+    color: inherit !important;
+    text-shadow: none !important;
+    padding: 0 !important;
+    background: transparent !important;
+}
+
+/* Empty state */
+.ui-listview:empty::after {
+    content: "Aucune tâche";
+    display: block;
+    text-align: center;
+    color: #999;
+    font-size: 14px;
+    padding: 20px;
+    font-style: italic;
+}
+
+/* ===== Done state ===== */
+#termineesList > li {
+    border-left-color: #1a1a1a !important;
+    background: #f5e8d3 !important;
+}
+#termineesList > li,
+#termineesList > li .ui-link {
+    text-decoration: line-through !important;
+    color: #888 !important;
+}
+
+/* Swipe hint */
+.swipe-hint {
+    text-align: center;
+    font-size: 12px;
+    color: #1a1a1a;
+    margin: 16px 0 8px;
+    font-weight: 600;
+    background: #fff3e0;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px dashed #f97316;
+}

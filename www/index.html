@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: https://ssl.gstatic.com 'unsafe-eval' https://code.jquery.com; style-src 'self' 'unsafe-inline' https://code.jquery.com; script-src 'self' https://code.jquery.com 'unsafe-inline' 'unsafe-eval'; media-src *; img-src 'self' data: content: https://code.jquery.com;">
+        <meta name="format-detection" content="telephone=no">
+        <meta name="msapplication-tap-highlight" content="no">
+        <meta name="viewport" content="initial-scale=1, width=device-width, viewport-fit=cover">
+
+        <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+        <link rel="stylesheet" href="css/index.css">
+
+        <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+        <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+        <title>TodoList</title>
+    </head>
+    <body>
+        <div data-role="page" id="home">
+
+            <div data-role="header">
+                <h1>Mes Tâches</h1>
+            </div>
+
+            <div role="main" class="ui-content">
+                <form>
+                    <label for="taskField">Nouvelle tâche</label>
+                    <input type="text" id="taskField" placeholder="Ex: Réviser le cours de Cordova">
+
+                    <div class="ui-grid-a" style="margin-top: 10px;">
+                        <div class="ui-block-a" style="padding-right: 5px;">
+                            <input id="addButton" type="button" value="Ajouter" onclick="ajouterTache()">
+                        </div>
+                        <div class="ui-block-b" style="padding-left: 5px;">
+                            <input id="resetButton" type="button" value="Réinitialiser" onclick="reinitialiser()">
+                        </div>
+                    </div>
+                </form>
+
+                <p class="swipe-hint">← Swipe gauche : terminer  ·  Swipe droite : reprendre →</p>
+
+                <div class="section-title">
+                    En cours <span class="badge" id="enCoursCount">0</span>
+                </div>
+                <ul id="enCoursList" data-role="listview"></ul>
+
+                <div class="section-title done">
+                    Terminées <span class="badge" id="termineesCount">0</span>
+                </div>
+                <ul id="termineesList" data-role="listview"></ul>
+            </div>
+
+            <div data-role="footer" data-position="fixed">
+                <h1>M2GL &middot; Mai 2026</h1>
+            </div>
+
+        </div>
+
+        <script src="cordova.js"></script>
+        <script src="js/index.js"></script>
+    </body>
+</html>
